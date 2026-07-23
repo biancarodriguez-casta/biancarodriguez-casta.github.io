@@ -1,6 +1,6 @@
 ---
 title: "Winning 1st place in the Wearable Technology category state Maryland MESA competition."
-excerpt: "Freshman year victory with my team at the Maryland MESA state competition."<br/><img src='/images/500x300.png'>"
+excerpt: "Freshman year victory with my team at the Maryland MESA state competition." "<br/><img src='/images/500x300.png'>"
 collection: portfolio
 ---
 
